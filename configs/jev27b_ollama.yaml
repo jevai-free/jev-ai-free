@@ -1,0 +1,5 @@
+model: jev-27b-q4_k_m
+backbone: qwen3.8-27b
+license: Apache-2.0
+context_window: 262144
+primitives: [choice, score, noul]
